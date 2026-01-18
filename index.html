@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Essentrix®</title>
+
+    <!-- favicon -->
+    <link
+      rel="shortcut icon"
+      href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrZBTirOgzjaBi0u0v0Ea2xCxRLlXn6IQ89g&s"
+      type="image/x-icon"
+    />
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- bootstrap cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Eczar:wght@400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- nav section -->
+    <header class="mb-5">
+      <nav
+        class="navbar navbar-expand-lg m-3"
+        style="
+          border-radius: 15px;
+          border: 1px solid #c1bdbd8d;
+          padding: 10px;
+          background-color: #eeeeef;
+          box-shadow: 9px 15px 9px rgba(89, 77, 78, 0.5);
+        "
+      >
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html"
+            ><span style="color: red">E</span>ssentrix</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+            style="
+              background-color: #c21f1f;
+              padding: 3px;
+              width: 40px;
+              height: 40px;
+              border-radius: 50%;
+              box-shadow: 7px 5px 5px rgb(89, 77, 78);
+            "
+          >
+            <span class="navbar-toggler-icon"
+              ><img src="images/images.png" alt="" width="100%"
+            /></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul
+              class="navbar-nav mx-auto mb-2 mb-lg-0 w-100 justify-content-center"
+              style="font-weight: 600; font-size: 14px"
+            >
+              <li class="nav-item">
+                <a class="nav-link mx-lg-5" aria-current="page" href="menu.html"
+                  >Menu</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-lg-5" href="products.html">Products</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-lg-5" href="bean.html">Beans</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-lg-5" href="about-us.html">About us</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button
+                class="btn"
+                type="submit"
+                style="
+                  border-radius: 10px;
+                  background-color: #c21f1f;
+                  color: white;
+                  box-shadow: 5px 4px 4px rgb(89, 77, 78);
+                "
+              >
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- main content -->
+    <main>
+      <!--carousel section -->
+      <section>
+        <div
+          class="container-fluid my-4 mb-5"
+          style="
+            width: 98.5%;
+            padding: 0;
+            height: 450px;
+            border-radius: 15px;
+            border: 1px solid #c1bdbd8d;
+            box-shadow: 9px 15px 9px rgba(89, 77, 78, 0.5);
+          "
+        >
+          <div
+            id="carouselExampleInterval"
+            class="carousel slide"
+            data-bs-ride="carousel"
+          >
+            <div
+              class="carousel-inner"
+              style="
+                width: 100%;
+                margin: 0 auto;
+                height: 450px;
+                border-radius: 15px;
+              "
+            >
+              <div class="carousel-item active" data-bs-interval="2500">
+                <img
+                  src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y29mZmVlJTIwc2hvcHxlbnwwfHwwfHx8MA%3D%3D"
+                  class="d-block w-100"
+                  alt="..."
+                  style="height: 450px"
+                />
+                <div
+                  class="carousel-caption d-none d-md-block"
+                  style="
+                    background-color: #78767674;
+                    color: whitesmoke;
+                    text-shadow: 1px 1px 9px #c21f1f;
+                  "
+                >
+                  <h1>Essentrix Reverse® Coffee</h1>
+                  <br />
+                  <p>
+                    Since 2000,It always has been and will always be about
+                    quality. We are passionate about ethically sourcing only the
+                    finest Arabica coffee beans and rosting them with grate
+                    care.
+                    <br />
+                    Our passion for coffee is rivaled only by our love of
+                    sharing it.
+                  </p>
+                </div>
+              </div>
+
+              <div class="carousel-item" data-bs-interval="2500">
+                <img
+                  src="https://images.pexels.com/photos/1002740/pexels-photo-1002740.jpeg?cs=srgb&dl=pexels-igor-starkov-233202-1002740.jpg&fm=jpg"
+                  class="d-block w-100"
+                  alt="..."
+                  style="height: 450px"
+                />
+                <div
+                  class="carousel-caption d-none d-md-block"
+                  style="
+                    background-color: #78767674;
+                    color: whitesmoke;
+                    text-shadow: 1px 1px 9px #c21f1f;
+                  "
+                >
+                  <h1>Essentrix Reverse® Coffee</h1>
+                  <br />
+                  <p>
+                    Since 2000,It always has been and will always be about
+                    quality. We are passionate about ethically sourcing only the
+                    finest Arabica coffee beans and rosting them with grate
+                    care.
+                    <br />
+                    Our passion for coffee is rivaled only by our love of
+                    sharing it.
+                  </p>
+                </div>
+              </div>
+
+              <div class="carousel-item" data-bs-interval="2500">
+                <img
+                  src="https://sogoodcoffee.com/wp-content/uploads/2019/03/Brewing-Coffee-With-Chemex.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                  style="height: 450px"
+                />
+                <div
+                  class="carousel-caption d-none d-md-block"
+                  style="
+                    background-color: #78767674;
+                    color: whitesmoke;
+                    text-shadow: 1px 1px 9px #c21f1f;
+                  "
+                >
+                  <h1>Essentrix Reverse® Coffee</h1>
+                  <br />
+                  <p>
+                    Since 2000,It always has been and will always be about
+                    quality. We are passionate about ethically sourcing only the
+                    finest Arabica coffee beans and rosting them with grate
+                    care.
+                    <br />
+                    Our passion for coffee is rivaled only by our love of
+                    sharing it.
+                  </p>
+                </div>
+              </div>
+
+              <div class="carousel-item" data-bs-interval="2500">
+                <img
+                  src="https://images.tokopedia.net/blog-tokopedia-com/uploads/2019/09/Latte-art-1024x532.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                  style="height: 450px"
+                />
+                <div
+                  class="carousel-caption d-none d-md-block"
+                  style="
+                    background-color: #78767674;
+                    color: whitesmoke;
+                    text-shadow: 1px 1px 9px #c21f1f;
+                  "
+                >
+                  <h1>Essentrix Reverse® Coffee</h1>
+                  <br />
+                  <p>
+                    Since 2000,It always has been and will always be about
+                    quality. We are passionate about ethically sourcing only the
+                    finest Arabica coffee beans and rosting them with grate
+                    care.
+                    <br />
+                    Our passion for coffee is rivaled only by our love of
+                    sharing it.
+                  </p>
+                </div>
+              </div>
+
+              <div class="carousel-item" data-bs-interval="2500">
+                <img
+                  src="https://scontent.furt2-1.fna.fbcdn.net/v/t39.30808-6/488162448_1115403260603538_1302123768242602588_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=-mjbPPQm52UQ7kNvwGGsY91&_nc_oc=AdmydiKXbloDoNythAQdwqCsCA1mWbSozJfKaZGuHeNVxfepFUgxsRbsuK2pwzfy66ENNZKNxw3PAeKLkt2v9tJv&_nc_zt=23&_nc_ht=scontent.furt2-1.fna&_nc_gid=uFN1Af4i5fzW271iLT1Y7Q&oh=00_Afm0-4mZRhcV-ah_YJO0RI4FBnLpr6hTaLW4bnBY0uxkdw&oe=6955B0EF"
+                  class="d-block w-100"
+                  alt="..."
+                  style="height: 450px"
+                />
+                <div
+                  class="carousel-caption d-none d-md-block"
+                  style="
+                    background-color: #78767674;
+                    color: whitesmoke;
+                    text-shadow: 1px 1px 9px #c21f1f;
+                  "
+                >
+                  <h1>Essentrix Reverse® Coffee</h1>
+                  <br />
+                  <p>
+                    Since 2000,It always has been and will always be about
+                    quality. We are passionate about ethically sourcing only the
+                    finest Arabica coffee beans and rosting them with grate
+                    care.
+                    <br />
+                    Our passion for coffee is rivaled only by our love of
+                    sharing it.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- offer section -->
+      <section>
+        <div
+          class="container-fluid my-4 mb-5"
+          style="
+            width: 98.5%;
+            border-radius: 15px;
+            background-color: #eeeeef;
+            border: 1px solid #c1bdbd8d;
+            box-shadow: 9px 15px 9px rgba(89, 77, 78, 0.5);
+          "
+        >
+          <h2 class="my-4">What We Offers?</h2>
+          <div class="row">
+            <div class="col-lg-6 p-5">
+              <div>
+                <img
+                  class="offer-img"
+                  src="https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YnNzMDdqMnczM3JvejhqcHBoeXZxeXhtdndvNWh5NmUyMWp1djk4ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/iPLOkxZBiwWTxIcyGW/giphy.webp"
+                  alt=""
+                  style="
+                    width: 250px;
+                    height: 250px;
+                    border-radius: 50%;
+                    box-shadow: 10px 10px 9px rgba(89, 77, 78, 0.5);
+                    float: left;
+                    margin-right: 20px;
+                  "
+                />
+              </div>
+              <h3>Your local all over</h3>
+              <p
+                style="
+                  font-size: medium;
+                  font-weight: 300;
+                  line-height: 1.8rem;
+                  text-align: start;
+                "
+              >
+                Enjoy our range of Essentrix® specialty coffee, expertly crafted
+                to bring The Coffee Club flavour you love, home with you.
+              </p>
+              <button class="offer-btn">Get Now</button>
+            </div>
+
+            <div class="col-lg-6 p-5">
+              <div>
+                <img
+                  class="offer-img"
+                  src="https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NmdlYWVoNGYxeDl5NjRpMGF0NWVkOWQ2cDNsNGJ6ZmJnemE0ZXZiMCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JUMagNHzWMeAkx9pyV/giphy.webp"
+                  alt=""
+                  style="
+                    width: 250px;
+                    height: 250px;
+                    border-radius: 50%;
+                    box-shadow: 10px 10px 9px rgba(89, 77, 78, 0.5);
+                    float: left;
+                    margin-right: 20px;
+                  "
+                />
+              </div>
+              <h3>Exclusive Club Offers</h3>
+              <p
+                style="
+                  font-size: medium;
+                  font-weight: 300;
+                  line-height: 1.8rem;
+                  text-align: start;
+                "
+              >
+                Download and join The Club to access exclusive offers, be the
+                first to know exciting news and more.
+              </p>
+              <button class="offer-btn">Join Now</button>
+            </div>
+
+            <div class="col-lg-6 p-5">
+              <div>
+                <img
+                  class="offer-img"
+                  src="https://media2.giphy.com/media/97Qwv5P9HbwjMpHmrp/giphy.webp"
+                  alt=""
+                  style="
+                    width: 250px;
+                    height: 250px;
+                    border-radius: 50%;
+                    box-shadow: 10px 10px 9px rgba(89, 77, 78, 0.5);
+                    float: left;
+                    margin-right: 20px;
+                  "
+                />
+              </div>
+              <h3>The Essentrix Club</h3>
+              <p
+                style="
+                  font-size: medium;
+                  font-weight: 300;
+                  line-height: 1.8rem;
+                  text-align: start;
+                "
+              >
+                Meet three new dairy-free drinks at The Essentrix Club. Made
+                with Cocobella Coconut Water and topped with Signature Cloud.
+              </p>
+              <button class="offer-btn">Try Now</button>
+            </div>
+
+            <div class="col-lg-6 p-5">
+              <div>
+                <img
+                  class="offer-img"
+                  src="https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3a3puM205bnF5c2IxdWVkemIwb2p2b3J4cGE2NW12OGg3cjZkbWRheiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/41SpMDDPweVpJ8QEWo/giphy.webp"
+                  alt=""
+                  style="
+                    width: 250px;
+                    height: 250px;
+                    border-radius: 50%;
+                    box-shadow: 10px 10px 9px rgba(89, 77, 78, 0.5);
+                    float: left;
+                    margin-right: 20px;
+                  "
+                />
+              </div>
+              <h3>We Make The Coffee,You Make The Club</h3>
+              <p
+                style="
+                  font-size: medium;
+                  font-weight: 300;
+                  line-height: 1.8rem;
+                  text-align: start;
+                "
+              >
+                Earn points on every purchase, unlock exclusive rewards and
+                access special offers just for you.
+              </p>
+              <button class="offer-btn">Get rewards</button>
+            </div>
+          </div>
+          <div></div>
+        </div>
+      </section>
+      <!-- video section  -->
+      <section>
+        <div
+          class="container-fluid my-4 mb-5"
+          style="
+            width: 98.5%;
+            border-radius: 15px;
+            border: 1px solid #c1bdbd8d;
+            background-color: #eeeeef;
+            box-shadow: 9px 15px 9px rgba(89, 77, 78, 0.5);
+          "
+        >
+          <div class="p-4">
+            <video autoplay muted loop width="100%">
+              <source src="videos/essentrix.video.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </section>
+      <!-- check section -->
+      <section
+        class="container-fluid my-4 mb-5"
+        style="
+          width: 98.5%;
+          border-radius: 15px;
+          border: 1px solid #c1bdbd8d;
+          background-color: #eeeeef;
+          box-shadow: 9px 15px 9px rgba(89, 77, 78, 0.5);
+        "
+      >
+        <div
+          class="row m-1"
+          style="
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+            text-align: center;
+          "
+        >
+          <h2 class="my-4" style="text-decoration: underline">
+            Browse our categories
+          </h2>
+          <div
+            class="home-card my-4"
+            style="background-color: white; width: 250px; height: 350px"
+          >
+            <img
+              src="/images/coffee.jpeg"
+              class="card-img"
+              alt="..."
+              style="border-radius: 10px; margin-bottom: 12px"
+            />
+            <div class="card-body">
+              <h5 class="card-title mb-5">Coffee</h5>
+
+              <div class="card-btn">
+                <a href="menu.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Check
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 350px"
+          >
+            <img
+              src="/images/v6o.jpeg"
+              class="card-img"
+              alt="..."
+              style="border-radius: 10px; margin-bottom: 12px"
+            />
+            <div class="card-body">
+              <h5 class="card-title mb-5">Products</h5>
+
+              <div class="card-btn">
+                <a href="products.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Check
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 350px"
+          >
+            <img
+              src="/images/coffee-pack.jpeg"
+              class="card-img"
+              alt="..."
+              style="border-radius: 10px; margin-bottom: 12px"
+            />
+            <div class="card-body">
+              <h5 class="card-title mb-5">Beans</h5>
+
+              <div class="card-btn">
+                <a href="bean.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Check
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 350px"
+          >
+            <img
+              src="/images/delivery.jpeg"
+              class="card-img"
+              alt="..."
+              style="border-radius: 10px; margin-bottom: 12px"
+            />
+            <div class="card-body">
+              <h5 class="card-title mb-5">Delivery</h5>
+
+              <div class="card-btn">
+                <a href="login.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Check
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer>
+      <div
+        class="container-fluid my-4"
+        style="
+          border-radius: 15px;
+          border: 1px solid #c1bdbd8d;
+          background-color: #eeeeef;
+          box-shadow: 9px 15px 9px rgba(89, 77, 78, 0.5);
+          margin: 0 auto;
+          width: 98.5%;
+        "
+      >
+        <div
+          class="row p-4"
+          style="
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: start;
+            line-height: 1.8rem;
+          "
+        >
+          <div class="footer-links col-lg-3">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="bean.html">Beans</a></li>
+              <li><a href="about-us.html">About us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links col-lg-3">
+            <h3>Information</h3>
+            <ul>
+              <li><a href="#">Privacy Notice</a></li>
+              <li><a href="#">Terms of Use</a></li>
+              <li><a href="#">Cookie Preferences</a></li>
+              <li><a href="#">Accessibility</a></li>
+              <li><a href="#">Do Not Share My Personal Information</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links col-lg-3">
+            <h3>Contact Us</h3>
+
+            <ul>
+              <li>
+                <a href="#"
+                  ><i class="fa-solid fa-location-dot"></i> Address: No.
+                  372-378, 36th St (middle), SouthCoast, Maxico.</a
+                >
+              </li>
+
+              <li>
+                <a href="#"
+                  ><i class="fa-solid fa-square-phone me-2"></i> Phone No: +959
+                  077 248 346</a
+                >
+              </li>
+
+              <li>
+                <a href="#"
+                  ><i class="fa-solid fa-envelope me-2"></i> Gmail:
+                  Essentrix.coffee@gmail.com</a
+                >
+              </li>
+
+              <li>
+                <a href="#"
+                  ><i class="fa-solid fa-store"></i> Store Hour:
+                  8:00AM-9:00PM</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-links col-lg-3">
+            <h3><span style="color: red">E</span>ssentrix</h3>
+            <p>
+              You Call It Coffee<br />
+              I Call It My Emotional Support Beverages!
+            </p>
+            <br />
+
+            <span class="social-icon">
+              <a href="www.facebook.com"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+
+              <a href="www.twitter.com"
+                ><i class="fa-brands fa-x-twitter"></i>
+              </a>
+
+              <a href="www.linkedin.com">
+                <i class="fa-brands fa-telegram"></i
+              ></a>
+
+              <a href="www.instagram.com"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+            </span>
+          </div>
+        </div>
+
+        <div class="footer-copy text-center" style="width: 80%; margin: 0 auto">
+          &copy; 2026 Essentrix® Coffee. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- bootstrap cdn -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

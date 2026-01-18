@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Essentrix®</title>
+
+    <!-- favicon -->
+    <link
+      rel="shortcut icon"
+      href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrZBTirOgzjaBi0u0v0Ea2xCxRLlXn6IQ89g&s"
+      type="image/x-icon"
+    />
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- bootstrap cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Eczar:wght@400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- nav section -->
+    <header class="mb-5">
+      <nav
+        class="navbar navbar-expand-lg m-3"
+        style="
+          border-radius: 15px;
+          border: 1px solid #c1bdbd8d;
+          padding: 10px;
+          background-color: #eeeeef;
+          box-shadow: 9px 15px 9px rgba(89, 77, 78, 0.5);
+        "
+      >
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html"
+            ><span style="color: red">E</span>ssentrix</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+            style="
+              background-color: #c21f1f;
+              padding: 3px;
+              width: 40px;
+              height: 40px;
+              border-radius: 50%;
+              box-shadow: 7px 5px 5px rgb(89, 77, 78);
+            "
+          >
+            <span class="navbar-toggler-icon"
+              ><img src="images/images.png" alt="" width="100%"
+            /></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul
+              class="navbar-nav mx-auto mb-2 mb-lg-0 w-100 justify-content-center"
+              style="font-weight: 600; font-size: 14px"
+            >
+              <li class="nav-item">
+                <a class="nav-link mx-lg-5" aria-current="page" href="menu.html"
+                  >Menu</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-lg-5" href="products.html">Products</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-lg-5" href="bean.html">Beans</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link mx-lg-5" href="about-us.html">About us</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button
+                class="btn"
+                type="submit"
+                style="
+                  border-radius: 10px;
+                  background-color: #c21f1f;
+                  color: white;
+                  box-shadow: 5px 4px 4px rgb(89, 77, 78);
+                "
+              >
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- main content -->
+    <main>
+      <!-- Menu section -->
+      <section
+        class="container-fluid my-4 mb-5"
+        style="
+          width: 98.5%;
+          border-radius: 15px;
+          border: 1px solid #c1bdbd8d;
+          background-color: #eeeeef;
+          box-shadow: 9px 15px 9px rgba(89, 77, 78, 0.5);
+        "
+      >
+        <div
+          class="row m-1"
+          style="
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            align-items: center;
+          "
+        >
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 370px"
+          >
+            <img src="/images/americano.avif" class="menu-img" alt="..." />
+            <div class="card-body">
+              <h5 class="">Americano</h5>
+              <p class="" style="line-height: 1.5rem">
+                Espresso shots topped with hot water create a light layer of
+                crema culminating in this wonderfully rich cup with depth.
+              </p>
+              <div class="card-price m-2"><span>$19.90</span></div>
+              <div class="card-btn">
+                <a href="login.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Order
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 370px"
+          >
+            <img src="/images/Cappuccino.jpg" class="menu-img" alt="..." />
+            <div class="card-body">
+              <h5 class="">Cappuccino</h5>
+              <p class="" style="line-height: 1.5rem">
+                Dark, rich espresso lies in wait under a smoothed and stretched
+                layer of thick milk foam.
+              </p>
+              <div class="card-price m-2"><span> $20.40</span></div>
+              <div class="card-btn">
+                <a href="login.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Order
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 370px"
+          >
+            <img src="/images/flat-white.webp" class="menu-img" alt="..." />
+            <div class="card-body">
+              <h5 class="">Flat White</h5>
+              <p class="" style="line-height: 1.5rem">
+                Espresso get the perfect amount of steamed milk to create a
+                not-too-strong, not-too-creamy,just-right flavor.
+              </p>
+              <div class="card-price m-2"><span>$15.90</span></div>
+              <div class="card-btn">
+                <a href="login.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Order
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 370px"
+          >
+            <img
+              src="/images/Caramel Brulée Latte.jpg"
+              class="menu-img"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="">Caramel Brulée Latte</h5>
+              <p class="" style="line-height: 1.5rem">
+                Espresso, steamed milk and caramel brulée sauce finished with
+                whipped cream and a supreme topping.
+              </p>
+              <div class="card-price m-2"><span>$29.90</span></div>
+              <div class="card-btn">
+                <a href="login.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Order
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 370px"
+          >
+            <img src="/images/Caffè Mocha.jpg" class="menu-img" alt="..." />
+            <div class="card-body">
+              <h5 class="">Caffè Mocha</h5>
+              <p class="" style="line-height: 1.5rem">
+                espresso combined with bittersweet mocha sauce and steamed milk,
+                then topped with sweetened whipped cream.
+              </p>
+              <div class="card-price m-2"><span>$19.90</span></div>
+              <div class="card-btn">
+                <a href="login.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Order
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 370px"
+          >
+            <img
+              src="/images/Apple Oatmilk Macchiato.webp"
+              class="menu-img"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="">Apple Oatmilk Macchiato</h5>
+              <p class="" style="line-height: 1.5rem">
+                Espresso Roast, creamy oatmilk, ice and spiced-apple drizzle to
+                create a delicious apple crisp you can sip.
+              </p>
+              <div class="card-price m-2"><span>$21.90</span></div>
+              <div class="card-btn">
+                <a href="login.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Order
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 370px"
+          >
+            <img src="/images/matcha.webp" class="menu-img" alt="..." />
+            <div class="card-body">
+              <h5 class="">Pistachio Matcha Latte</h5>
+              <p class="" style="line-height: 1.5rem">
+                Smooth & creamy matcha sweetened just right and served with
+                Pistachio milk. This your senses to pure green delight.
+              </p>
+              <div class="card-price m-2"><span>$26.90</span></div>
+              <div class="card-btn">
+                <a href="login.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Order
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 370px"
+          >
+            <img src="/images/Chai Tea.webp" class="menu-img" alt="..." />
+            <div class="card-body">
+              <h5 class="">Chai Tea</h5>
+              <p class="" style="line-height: 1.5rem">
+                Black tea infused with warm clove, cardamom, cinnamon and ginger
+                notes. A bold, distinctive chai tea.
+              </p>
+              <div class="card-price m-2"><span>$33.90</span></div>
+              <div class="card-btn">
+                <a href="login.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Order
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 370px"
+          >
+            <img
+              src="/images/nitro cold brew.webp"
+              class="menu-img"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="">Nitro cold brew</h5>
+              <p class="" style="line-height: 1.5rem">
+                coffee concentrate produced by steeping coffee beans or grounds
+                in cold water for 12 to 24 hours.
+              </p>
+              <div class="card-price m-2"><span>$29.50</span></div>
+              <div class="card-btn">
+                <a href="login.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Order
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="home-card my-4"
+            style="background-color: #fff; width: 250px; height: 370px"
+          >
+            <img src="/images/protein coffee.webp" class="menu-img" alt="..." />
+            <div class="card-body">
+              <h5 class="">Protein coffee</h5>
+              <p class="" style="line-height: 1.5rem">
+                A coffee protein smoothie is a great way to start your morning,
+                recover from a workout
+              </p>
+              <div class="card-price m-2"><span>$19.90</span></div>
+              <div class="card-btn">
+                <a href="login.html"
+                  ><i class="fa-solid fa-cart-arrow-down"></i> Order
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer>
+      <div
+        class="container-fluid my-4"
+        style="
+          border-radius: 15px;
+          border: 1px solid #c1bdbd8d;
+          background-color: #eeeeef;
+          box-shadow: 9px 15px 9px rgba(89, 77, 78, 0.5);
+          margin: 0 auto;
+          width: 98.5%;
+        "
+      >
+        <div
+          class="row p-4"
+          style="
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: start;
+            line-height: 1.8rem;
+          "
+        >
+          <div class="footer-links col-lg-3">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="menu.html">Menu</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="bean.html">Beans</a></li>
+              <li><a href="about-us.html">About us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links col-lg-3">
+            <h3>Information</h3>
+            <ul>
+              <li><a href="#">Privacy Notice</a></li>
+              <li><a href="#">Terms of Use</a></li>
+              <li><a href="#">Cookie Preferences</a></li>
+              <li><a href="#">Accessibility</a></li>
+              <li><a href="#">Do Not Share My Personal Information</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links col-lg-3">
+            <h3>Contact Us</h3>
+
+            <ul>
+              <li>
+                <a href="#"
+                  ><i class="fa-solid fa-location-dot"></i> Address: No.
+                  372-378, 36th St (middle), SouthCoast, Maxico.</a
+                >
+              </li>
+
+              <li>
+                <a href="#"
+                  ><i class="fa-solid fa-square-phone me-2"></i> Phone No: +959
+                  077 248 346</a
+                >
+              </li>
+
+              <li>
+                <a href="#"
+                  ><i class="fa-solid fa-envelope me-2"></i> Gmail:
+                  Essentrix.coffee@gmail.com</a
+                >
+              </li>
+
+              <li>
+                <a href="#"
+                  ><i class="fa-solid fa-store"></i> Store Hour:
+                  8:00AM-9:00PM</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-links col-lg-3">
+            <h3><span style="color: red">E</span>ssentrix</h3>
+            <p>
+              You Call It Coffee<br />
+              I Call It My Emotional Support Beverages!
+            </p>
+            <br />
+
+            <span class="social-icon">
+              <a href="www.facebook.com"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+
+              <a href="www.twitter.com"
+                ><i class="fa-brands fa-x-twitter"></i>
+              </a>
+
+              <a href="www.linkedin.com">
+                <i class="fa-brands fa-telegram"></i
+              ></a>
+
+              <a href="www.instagram.com"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+            </span>
+          </div>
+        </div>
+
+        <div class="footer-copy text-center" style="width: 80%; margin: 0 auto">
+          &copy; 2026 Essentrix® Coffee. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- bootstrap cdn -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+      integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
